@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Synapse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════ Announcement banner ══════════ -->
+  <div class="banner" id="banner">
+    <div class="banner-inner">
+      <span class="banner-gift"><i class="ri-gift-2-fill"></i></span>
+      <span class="banner-text">Claim your $25 welcome bonus on first swap</span>
+      <span class="banner-dot">・</span>
+      <a class="banner-link" href="#">Claim now <svg class="arrow-ne" viewBox="0 0 16 16"><path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.8M11.5 4.5v5.7"/></svg></a>
+    </div>
+    <button class="banner-close" id="bannerClose" aria-label="Dismiss"><i class="ri-close-line"></i></button>
+  </div>
+
+  <!-- ══════════ Navbar ══════════ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/logo-synapse.svg" alt="" width="24" height="24" />
+        <span>Synapse</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <div class="nav-drop">
+          <a href="#" aria-haspopup="true">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <div class="drop-panel">
+            <a class="drop-item" href="#"><i class="ri-brain-line"></i>Smart spending insights</a>
+            <a class="drop-item" href="#"><i class="ri-bill-line"></i>Automated payments</a>
+            <a class="drop-item" href="#"><i class="ri-bank-card-line"></i>Cards &amp; spending limits</a>
+            <a class="drop-item" href="#"><i class="ri-arrow-left-right-line"></i>Quick &amp; easy transfers</a>
+          </div>
+        </div>
+        <a href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+        <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <nav class="nav-mobile-links">
+        <a href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+        <a href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-mobile-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════ Article ══════════ -->
+    <article class="post">
+      <div class="container bordered post-panel">
+        <div class="glow glow-page-hero" aria-hidden="true"></div>
+        <div class="post-hero">
+          <a class="badge-pill post-cat" id="postCat" href="blog.html">Guides</a>
+          <h1 id="postTitle">Loading&hellip;</h1>
+          <div class="blog-meta post-meta">
+            <img id="postAvatar" src="assets/avatar-joan.png" alt="" />
+            <b id="postAuthor"></b> · <span id="postDate"></span>
+          </div>
+        </div>
+        <img class="post-cover" id="postCover" src="" alt="" />
+        <div class="post-body" id="postBody"></div>
+      </div>
+    </article>
+
+    <!-- ══════════ Divider strip ══════════ -->
+    <div class="mosaic-strip"></div>
+
+    <!-- ══════════ More posts ══════════ -->
+    <section class="blog">
+      <div class="container bordered blog-panel post-related">
+        <div class="section-title">
+          <span class="badge-pill">Keep reading</span>
+          <h2>More from the blog</h2>
+        </div>
+        <div class="blog-grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════ Footer ══════════ -->
+  <footer class="footer">
+    <div class="container footer-rails">
+      <div class="footer-cta">
+        <div>
+          <h2>Ready to move your<br />work forward?</h2>
+          <p>Turn your ideas into results with less effort.</p>
+        </div>
+        <a class="btn btn-white btn-lg footer-cta-btn" href="#">Start your free trial</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <div class="footer-copy">
+          <span>&copy; 2026 Synapse. All rights reserved.</span>
+          <a href="#" aria-label="X (Twitter)"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+        </div>
+        <nav class="footer-nav">
+          <a class="active" href="blog.html">Blog</a>
+          <a href="#">Services <span class="badge-new">NEW</span></a>
+          <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <a href="pricing.html">Pricing</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container footer-mosaic-rails">
+      <canvas class="footer-mosaic" id="footerMosaic"></canvas>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

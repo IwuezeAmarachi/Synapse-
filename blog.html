@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Synapse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════ Announcement banner ══════════ -->
+  <div class="banner" id="banner">
+    <div class="banner-inner">
+      <span class="banner-gift"><i class="ri-gift-2-fill"></i></span>
+      <span class="banner-text">Claim your $25 welcome bonus on first swap</span>
+      <span class="banner-dot">・</span>
+      <a class="banner-link" href="#">Claim now <svg class="arrow-ne" viewBox="0 0 16 16"><path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.8M11.5 4.5v5.7"/></svg></a>
+    </div>
+    <button class="banner-close" id="bannerClose" aria-label="Dismiss"><i class="ri-close-line"></i></button>
+  </div>
+
+  <!-- ══════════ Navbar ══════════ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/logo-synapse.svg" alt="" width="24" height="24" />
+        <span>Synapse</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <div class="nav-drop">
+          <a href="#" aria-haspopup="true">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <div class="drop-panel">
+            <a class="drop-item" href="#"><i class="ri-brain-line"></i>Smart spending insights</a>
+            <a class="drop-item" href="#"><i class="ri-bill-line"></i>Automated payments</a>
+            <a class="drop-item" href="#"><i class="ri-bank-card-line"></i>Cards &amp; spending limits</a>
+            <a class="drop-item" href="#"><i class="ri-arrow-left-right-line"></i>Quick &amp; easy transfers</a>
+          </div>
+        </div>
+        <a href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+        <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <nav class="nav-mobile-links">
+        <a href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+        <a href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-mobile-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════ Page hero ══════════ -->
+    <section class="page-hero">
+      <div class="container bordered ph-panel">
+        <div class="glow glow-page-hero" aria-hidden="true"></div>
+        <h1>Discover our<br />latest news</h1>
+        <p class="ph-sub">Product updates, practical guides and honest lessons on money — fresh from the team building Synapse.</p>
+      </div>
+    </section>
+
+    <!-- ══════════ Divider strip ══════════ -->
+    <div class="mosaic-strip"></div>
+
+    <!-- ══════════ Posts ══════════ -->
+    <section class="blog">
+      <div class="container bordered blog-panel">
+        <div class="blog-tabs">
+          <button class="blog-tab on" type="button" data-cat="all">All</button>
+          <button class="blog-tab" type="button" data-cat="basics">Money basics</button>
+          <button class="blog-tab" type="button" data-cat="guides">Guides</button>
+          <button class="blog-tab" type="button" data-cat="product">Product updates</button>
+          <button class="blog-tab" type="button" data-cat="engineering">Engineering</button>
+        </div>
+        <div class="blog-grid">
+          <a class="blog-card" href="post.html?p=cash-buffer" data-cat="guides">
+            <img class="cover" src="assets/blog-jar.jpg" alt="Coins stacked in a glass jar" />
+            <h3>How to build a cash buffer without freezing growth</h3>
+            <p>A practical framework for deciding how many months of runway to hold — and where to keep it so it still earns.</p>
+            <div class="blog-meta"><img src="assets/avatar-maya.jpg" alt="" /><b>Maya Chen</b> · <span>14 July, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=multi-currency-accounts" data-cat="basics">
+            <img class="cover" src="assets/blog-cards.jpg" alt="A stack of bank cards" />
+            <h3>Multi-currency accounts, explained in plain English</h3>
+            <p>What actually happens when you hold, convert and spend in ten currencies — the fees, the timing and the traps to avoid.</p>
+            <div class="blog-meta"><img src="assets/avatar-david.jpg" alt="" /><b>David Okafor</b> · <span>30 June, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=smarter-scheduled-payments" data-cat="product">
+            <img class="cover" src="assets/blog-app.jpg" alt="Finance app on a phone" />
+            <h3>Scheduled payments just got smarter</h3>
+            <p>Our scheduling engine now retries failed transfers automatically and warns you before a bill would overdraw an account.</p>
+            <div class="blog-meta"><img src="assets/avatar-sofia.jpg" alt="" /><b>Sofia Almeida</b> · <span>22 June, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=spending-leaks" data-cat="guides">
+            <img class="cover" src="assets/blog-charts.jpg" alt="Laptop showing spending charts" />
+            <h3>The five spending leaks every small team has</h3>
+            <p>From forgotten seats to duplicate tools — how to find the quiet costs draining your budget each month.</p>
+            <div class="blog-meta"><img src="assets/avatar-liam.jpg" alt="" /><b>Liam Carter</b> · <span>9 June, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=reconciliation-engine" data-cat="engineering">
+            <img class="cover" src="assets/blog-terminal.jpg" alt="Card payment at a terminal" />
+            <h3>How we reconcile a million transactions a day</h3>
+            <p>A look inside the pipeline that matches, flags and settles payments in near real time — without waking anyone up.</p>
+            <div class="blog-meta"><img src="assets/avatar-david.jpg" alt="" /><b>David Okafor</b> · <span>27 May, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=virtual-vs-physical-cards" data-cat="basics">
+            <img class="cover" src="assets/blog-runway.jpg" alt="Calculator and financial statements" />
+            <h3>Virtual cards vs physical cards: when to use which</h3>
+            <p>Simple rules for choosing the right card for subscriptions, travel and day-to-day team spending.</p>
+            <div class="blog-meta"><img src="assets/avatar-maya.jpg" alt="" /><b>Maya Chen</b> · <span>12 May, 2026</span></div>
+          </a>
+          <a class="blog-card" href="post.html?p=spending-limits" data-cat="product">
+            <img class="cover" src="assets/blog-growth.jpg" alt="Coins and a growing plant" />
+            <h3>Introducing spending limits for every card</h3>
+            <p>Set weekly or monthly caps per card, per person or per team — live now on all paid plans.</p>
+            <div class="blog-meta"><img src="assets/avatar-sofia.jpg" alt="" /><b>Sofia Almeida</b> · <span>28 April, 2026</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════ Footer ══════════ -->
+  <footer class="footer">
+    <div class="container footer-rails">
+      <div class="footer-cta">
+        <div>
+          <h2>Ready to move your<br />work forward?</h2>
+          <p>Turn your ideas into results with less effort.</p>
+        </div>
+        <a class="btn btn-white btn-lg footer-cta-btn" href="#">Start your free trial</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <div class="footer-copy">
+          <span>&copy; 2026 Synapse. All rights reserved.</span>
+          <a href="#" aria-label="X (Twitter)"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+        </div>
+        <nav class="footer-nav">
+          <a class="active" href="blog.html">Blog</a>
+          <a href="#">Services <span class="badge-new">NEW</span></a>
+          <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <a href="pricing.html">Pricing</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container footer-mosaic-rails">
+      <canvas class="footer-mosaic" id="footerMosaic"></canvas>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

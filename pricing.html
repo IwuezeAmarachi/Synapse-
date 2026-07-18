@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — Synapse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════ Announcement banner ══════════ -->
+  <div class="banner" id="banner">
+    <div class="banner-inner">
+      <span class="banner-gift"><i class="ri-gift-2-fill"></i></span>
+      <span class="banner-text">Claim your $25 welcome bonus on first swap</span>
+      <span class="banner-dot">・</span>
+      <a class="banner-link" href="#">Claim now <svg class="arrow-ne" viewBox="0 0 16 16"><path d="M4.5 11.5 11.5 4.5M11.5 4.5H5.8M11.5 4.5v5.7"/></svg></a>
+    </div>
+    <button class="banner-close" id="bannerClose" aria-label="Dismiss"><i class="ri-close-line"></i></button>
+  </div>
+
+  <!-- ══════════ Navbar ══════════ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/logo-synapse.svg" alt="" width="24" height="24" />
+        <span>Synapse</span>
+      </a>
+      <nav class="nav-links">
+        <a href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <div class="nav-drop">
+          <a href="#" aria-haspopup="true">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <div class="drop-panel">
+            <a class="drop-item" href="#"><i class="ri-brain-line"></i>Smart spending insights</a>
+            <a class="drop-item" href="#"><i class="ri-bill-line"></i>Automated payments</a>
+            <a class="drop-item" href="#"><i class="ri-bank-card-line"></i>Cards &amp; spending limits</a>
+            <a class="drop-item" href="#"><i class="ri-arrow-left-right-line"></i>Quick &amp; easy transfers</a>
+          </div>
+        </div>
+        
+        <a class="active" href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+        <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <nav class="nav-mobile-links">
+        <a href="blog.html">Blog</a>
+        <a href="#">Services <span class="badge-new">NEW</span></a>
+        <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+        <a href="pricing.html">Pricing</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="nav-mobile-actions">
+        <a class="btn btn-ghost" href="#">Login</a>
+        <a class="btn btn-white" href="#">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════ Page hero ══════════ -->
+    <section class="page-hero">
+      <div class="container bordered ph-panel">
+        <div class="glow glow-page-hero" aria-hidden="true"></div>
+        <h1>Simple pricing,<br />built to scale.</h1>
+        <p class="ph-sub">Start free and upgrade as your money moves faster — there&rsquo;s a plan for every stage.</p>
+        <label class="billing-switch ph-switch" for="billingToggle">
+          <input type="checkbox" id="billingToggle" />
+          <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+          <span class="switch-text">Save 20% when billed yearly</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ══════════ Plans ══════════ -->
+    <section class="pricing">
+      <div class="container bordered p-panel p-panel-page">
+        <div class="glow glow-pricing" aria-hidden="true"></div>
+        <div class="pricing-grid">
+          <div class="p-card">
+            <div class="p-top">
+              <h3>Free plan</h3>
+              <p>Perfect for freelancers or individuals managing everyday finances.</p>
+              <a class="p-btn" href="#">Get started free</a>
+              <div class="p-price"><b>$0</b></div>
+            </div>
+            <div class="p-detail">
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Free domestic transfers</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Virtual debit card</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Expense tracking dashboard</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Basic currency exchange</div>
+            </div>
+          </div>
+
+          <div class="p-card p-featured">
+            <div class="p-top">
+              <h3>Business plan</h3>
+              <p>For small teams and startups sending, receiving and managing global payments.</p>
+              <div class="p-price"><b data-m="$49" data-y="$39">$49</b><span>/mo</span></div>
+              <a class="p-btn p-btn-featured" href="#">Get started free</a>
+            </div>
+            <div class="p-detail">
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Multi-user access</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Local + international transfers</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Invoicing &amp; payment requests</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Virtual &amp; physical cards</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Currency accounts in 10+ currencies</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Priority email &amp; chat support</div>
+            </div>
+          </div>
+
+          <div class="p-card">
+            <div class="p-top">
+              <h3>Global plan</h3>
+              <p>Built for scaling companies with finance teams and compliance needs.</p>
+              <a class="p-btn" href="#">Get started free</a>
+              <div class="p-price"><b data-m="$399" data-y="$319">$399</b><span>/mo</span></div>
+            </div>
+            <div class="p-detail">
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Dedicated account manager</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Custom limits &amp; permissions</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Real-time transaction reporting</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Advanced API access</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Automated payouts &amp; payroll</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Legal &amp; compliance onboarding</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>Multi-entity account support</div>
+              <div class="p-item"><i class="ri-checkbox-circle-fill"></i>SOC 2 Type II &amp; GDPR compliance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ Divider strip ══════════ -->
+    <div class="mosaic-strip"></div>
+
+    <!-- ══════════ Brands ══════════ -->
+    <section class="brands">
+      <div class="brands-inner">
+        <div class="brands-track">
+          <div class="brands-set">
+            <div class="brand"><img src="assets/brand-synergy.svg" alt="" /><span>Synergy™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-horizon.svg" alt="" /><span>Horizon™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-catalyst.svg" alt="" /><span>Catalyst™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-phoenix.svg" alt="" /><span>Phoenix™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-pulse.svg" alt="" /><span>Pulse™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-solaris.svg" alt="" /><span>Solaris™</span></div>
+            <div class="brand-divider"></div>
+            <div class="brand"><img src="assets/brand-aurora.svg" alt="" /><span>Aurora™</span></div>
+            <div class="brand-divider"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ Divider strip ══════════ -->
+    <div class="mosaic-strip"></div>
+
+    <!-- ══════════ Compare plans ══════════ -->
+    <section class="compare">
+      <div class="container bordered cmp-panel">
+        <div class="section-title">
+          <span class="badge-pill">Compare plans</span>
+          <h2>Choose the plan<br />that fits your stage</h2>
+        </div>
+        <div class="cmp-table-wrap">
+          <table class="cmp-table">
+            <colgroup>
+              <col />
+              <col />
+              <col class="cmp-feat" />
+              <col />
+            </colgroup>
+            <thead>
+              <tr>
+                <th></th>
+                <th>Free plan<small>$0</small></th>
+                <th>Business plan<small>$49/mo</small></th>
+                <th>Global plan<small>$399/mo</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="cmp-cat"><td colspan="4">Platform</td></tr>
+              <tr><td>Expense tracking dashboard</td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Multi-user access</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Virtual cards</td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Physical cards</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Real-time transaction reporting</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr class="cmp-cat"><td colspan="4">Payments</td></tr>
+              <tr><td>Domestic transfers</td><td class="cmp-val">Free</td><td class="cmp-val">Free</td><td class="cmp-val">Free</td></tr>
+              <tr><td>International transfers</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Currency accounts</td><td class="cmp-val">1</td><td class="cmp-val">10+</td><td class="cmp-val">Custom</td></tr>
+              <tr><td>Invoicing &amp; payment requests</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Automated payouts &amp; payroll</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr class="cmp-cat"><td colspan="4">Support</td></tr>
+              <tr><td>Email support</td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Priority email &amp; chat support</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Dedicated account manager</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Legal &amp; compliance onboarding</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr class="cmp-cat"><td colspan="4">Security &amp; compliance</td></tr>
+              <tr><td>Two-factor authentication</td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Custom limits &amp; permissions</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>Advanced API access</td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr><td>SOC 2 Type II &amp; GDPR compliance</td><td><span class="cmp-no">—</span></td><td><span class="cmp-no">—</span></td><td><i class="ri-checkbox-circle-fill cmp-yes"></i></td></tr>
+              <tr class="cmp-cta">
+                <td></td>
+                <td><a class="p-btn" href="#">Get started free</a></td>
+                <td><a class="p-btn p-btn-featured" href="#">Get started free</a></td>
+                <td><a class="p-btn" href="#">Get started free</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ Divider strip ══════════ -->
+    <div class="mosaic-strip"></div>
+
+    <!-- ══════════ FAQ ══════════ -->
+    <section class="faq">
+      <div class="container bordered faq-panel">
+        <div class="glow glow-faq" aria-hidden="true"></div>
+        <div class="section-title">
+          <span class="badge-pill">Frequently asked questions</span>
+          <h2>Got questions?<br />We&rsquo;ve got answers.</h2>
+        </div>
+        <p class="faq-contact">Have a question that is not answered here? Contact us at <a href="mailto:support@synapse.com">support@synapse.com</a></p>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">Is there a free trial available?<i class="ri-subtract-line"></i></button>
+            <div class="faq-a">
+              <p>Every paid plan comes with a 14-day free trial — no credit card required. You can also stay on the Free plan for as long as you like.</p>
+              <p>If you upgrade during the trial, you keep everything you&rsquo;ve already set up and only start paying when the trial ends.</p>
+              <span class="faq-date">2 April, 2026</span>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Can I upgrade or downgrade my plan anytime?<i class="ri-add-line"></i></button>
+            <div class="faq-a">
+              <p>Yes — switch plans anytime from your billing settings. Upgrades take effect immediately, and we prorate the difference automatically.</p>
+              <p>If you downgrade, you keep your current features until the end of the billing period, then move to the new plan.</p>
+              <span class="faq-date">30 May, 2026</span>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">What does the yearly discount include?<i class="ri-add-line"></i></button>
+            <div class="faq-a">
+              <p>Billing yearly saves you 20% on any paid plan — Business drops to $39/mo and Global to $319/mo, billed once a year.</p>
+              <p>You can switch between monthly and yearly billing at any time; the change applies from your next billing cycle.</p>
+              <span class="faq-date">14 June, 2026</span>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">How secure is my financial data?<i class="ri-add-line"></i></button>
+            <div class="faq-a">
+              <p>We use bank-level encryption, two-factor authentication, and comply with major global standards such as PSD2, GDPR, and SOC 2.</p>
+              <p>Your financial data is encrypted both at rest and in transit, and our systems are monitored 24/7 for unusual activity. We also undergo regular third-party audits to ensure the highest level of security and compliance.</p>
+              <span class="faq-date">24 May, 2026</span>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Do you offer discounts for startups or nonprofits?<i class="ri-add-line"></i></button>
+            <div class="faq-a">
+              <p>Yes — eligible early-stage startups and registered nonprofits get 50% off the Business plan for their first year.</p>
+              <p>Reach out to our team with a short note about your organisation and we&rsquo;ll set it up within a business day.</p>
+              <span class="faq-date">9 July, 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════ Footer ══════════ -->
+  <footer class="footer">
+    <div class="container footer-rails">
+      <div class="footer-cta">
+        <div>
+          <h2>Ready to move your<br />work forward?</h2>
+          <p>Turn your ideas into results with less effort.</p>
+        </div>
+        <a class="btn btn-white btn-lg footer-cta-btn" href="#">Start your free trial</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <div class="footer-copy">
+          <span>&copy; 2026 Synapse. All rights reserved.</span>
+          <a href="#" aria-label="X (Twitter)"><i class="ri-twitter-x-line"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+        </div>
+        <nav class="footer-nav">
+          <a href="blog.html">Blog</a>
+          <a href="#">Services <span class="badge-new">NEW</span></a>
+          <a href="#">Solutions <i class="ri-arrow-down-s-line"></i></a>
+          <a class="active" href="pricing.html">Pricing</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container footer-mosaic-rails">
+      <canvas class="footer-mosaic" id="footerMosaic"></canvas>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
