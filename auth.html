@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in — Synapse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+
+  <!-- decorative page frame: corner brackets + edge dots (our lines) -->
+  <div class="auth-frame" aria-hidden="true">
+    <span class="frame-mark fm-tl"></span>
+    <span class="frame-mark fm-tr"></span>
+    <span class="frame-mark fm-bl"></span>
+    <span class="frame-mark fm-br"></span>
+    <span class="frame-dot fd-1"></span>
+    <span class="frame-dot fd-2"></span>
+    <span class="frame-dot fd-3"></span>
+    <span class="frame-dot fd-4"></span>
+  </div>
+
+  <header class="auth-head">
+    <a class="nav-logo auth-logo" href="index.html">
+      <img src="assets/logo-synapse.svg" alt="" width="24" height="24" />
+      <span>Synapse</span>
+    </a>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-col">
+      <div class="glow glow-auth" aria-hidden="true"></div>
+
+      <div class="auth-tabs" role="tablist" aria-label="Authentication">
+        <button class="auth-tab active" id="tabLogin" type="button" role="tab" aria-selected="true" data-pane="login">Log In</button>
+        <span class="auth-tab-sep" aria-hidden="true"></span>
+        <button class="auth-tab" id="tabSignup" type="button" role="tab" aria-selected="false" data-pane="signup">Sign Up</button>
+        <span class="auth-tab-line" id="authTabLine" aria-hidden="true"></span>
+      </div>
+
+      <span class="sparkle auth-sparkle-l" aria-hidden="true"></span>
+      <span class="sparkle auth-sparkle-r" aria-hidden="true"></span>
+
+      <!-- ── Log In pane ── -->
+      <section class="auth-pane" id="paneLogin" role="tabpanel" aria-labelledby="tabLogin">
+        <div class="auth-title">
+          <span class="auth-num">00</span>
+          <span class="auth-mid">·</span>
+          <span class="auth-caret"></span>
+          <h1>Log In</h1>
+        </div>
+        <div class="auth-rule"></div>
+
+        <form class="auth-form" novalidate>
+          <div class="f-group">
+            <label class="f-label" for="loginEmail">Email</label>
+            <div class="f-box">
+              <input type="email" id="loginEmail" name="email" placeholder="Enter your email" autocomplete="email" />
+            </div>
+          </div>
+          <div class="f-group">
+            <label class="f-label" for="loginPass">Password</label>
+            <div class="f-box">
+              <input type="password" id="loginPass" name="password" placeholder="Enter your password" autocomplete="current-password" />
+              <button class="f-eye" type="button" aria-label="Show password"><i class="ri-eye-off-line"></i></button>
+            </div>
+          </div>
+          <button class="auth-btn" type="submit">Log In</button>
+        </form>
+
+        <div class="auth-rule"></div>
+        <a class="auth-btn auth-btn-ghost" href="#">Forgot Your Password?</a>
+      </section>
+
+      <!-- ── Sign Up pane ── -->
+      <section class="auth-pane" id="paneSignup" role="tabpanel" aria-labelledby="tabSignup" hidden>
+        <div class="auth-title">
+          <span class="auth-num">01</span>
+          <span class="auth-mid">·</span>
+          <span class="auth-caret"></span>
+          <h1>Create your account</h1>
+        </div>
+        <div class="auth-rule"></div>
+
+        <form class="auth-form" novalidate>
+          <div class="f-row">
+            <div class="f-group">
+              <label class="f-label" for="suFirst">First Name</label>
+              <div class="f-box">
+                <input type="text" id="suFirst" name="given-name" placeholder="John" autocomplete="given-name" />
+              </div>
+            </div>
+            <div class="f-group">
+              <label class="f-label" for="suLast">Last Name</label>
+              <div class="f-box">
+                <input type="text" id="suLast" name="family-name" placeholder="Doe" autocomplete="family-name" />
+              </div>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label class="f-label" for="suEmail">Email</label>
+            <div class="f-box">
+              <input type="email" id="suEmail" name="email" placeholder="john@example.com" autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label class="f-label" for="suPhone">Phone Number</label>
+            <div class="f-phone">
+              <div class="f-box f-cc">
+                <select id="suCode" aria-label="Country code">
+                  <option value="+1" selected>&#127482;&#127480; +1</option>
+                  <option value="+44">&#127468;&#127463; +44</option>
+                  <option value="+234">&#127475;&#127468; +234</option>
+                  <option value="+1c">&#127464;&#127462; +1</option>
+                  <option value="+61">&#127462;&#127482; +61</option>
+                  <option value="+49">&#127465;&#127466; +49</option>
+                  <option value="+33">&#127467;&#127479; +33</option>
+                  <option value="+91">&#127470;&#127475; +91</option>
+                </select>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
+              </div>
+              <div class="f-box f-tel">
+                <input type="tel" id="suPhone" name="tel" placeholder="234 567 890" autocomplete="tel-national" />
+              </div>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label class="f-label" for="suPass">Password</label>
+            <div class="f-box">
+              <input type="password" id="suPass" name="new-password" placeholder="Create a password" autocomplete="new-password" />
+              <button class="f-eye" type="button" aria-label="Show password"><i class="ri-eye-off-line"></i></button>
+            </div>
+          </div>
+
+          <div class="pw-checks" id="pwChecks">
+            <span class="pw-check" data-rule="len"><i class="ri-close-line"></i>At least 8 characters</span>
+            <span class="pw-check" data-rule="letter"><i class="ri-close-line"></i>1 letter</span>
+            <span class="pw-check" data-rule="num"><i class="ri-close-line"></i>1 number</span>
+            <span class="pw-check" data-rule="special"><i class="ri-close-line"></i>1 special character</span>
+            <span class="pw-check" data-rule="space"><i class="ri-close-line"></i>No spaces</span>
+          </div>
+
+          <p class="auth-terms">By selecting &ldquo;Agree and Sign Up&rdquo; I confirm that I have read, understood, and agree to the <a href="#">Membership Code of Conduct</a>, <a href="#">Disclaimer</a>, <a href="#">Risk Warning</a>, <a href="#">Privacy Policy</a>, and <a href="#">Terms of Use</a>.</p>
+
+          <button class="auth-btn" type="submit">Agree and Sign Up</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

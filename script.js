@@ -467,4 +467,62 @@
       });
     });
   }
+
+  /* ── auth page: tab toggle, password eyes, live password checks ── */
+  const authTabs = document.querySelectorAll(".auth-tab");
+  if (authTabs.length) {
+    const tabLine = document.getElementById("authTabLine");
+    const panes = {
+      login: document.getElementById("paneLogin"),
+      signup: document.getElementById("paneSignup"),
+    };
+    function setAuthTab(name) {
+      authTabs.forEach(function (t) {
+        const on = t.dataset.pane === name;
+        t.classList.toggle("active", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      panes.login.hidden = name !== "login";
+      panes.signup.hidden = name !== "signup";
+      tabLine.style.transform = name === "signup" ? "translateX(125%)" : "translateX(0)";
+      document.title = (name === "signup" ? "Sign up" : "Log in") + " — Synapse";
+    }
+    authTabs.forEach(function (t) {
+      t.addEventListener("click", function () { setAuthTab(t.dataset.pane); });
+    });
+    if (location.hash === "#signup") setAuthTab("signup");
+
+    document.querySelectorAll(".f-eye").forEach(function (eye) {
+      eye.addEventListener("click", function () {
+        const input = eye.parentElement.querySelector("input");
+        const show = input.type === "password";
+        input.type = show ? "text" : "password";
+        eye.querySelector("i").className = show ? "ri-eye-line" : "ri-eye-off-line";
+        eye.setAttribute("aria-label", show ? "Hide password" : "Show password");
+      });
+    });
+
+    const suPass = document.getElementById("suPass");
+    if (suPass) {
+      const pwRules = {
+        len: function (v) { return v.length >= 8; },
+        letter: function (v) { return /[a-zA-Z]/.test(v); },
+        num: function (v) { return /\d/.test(v); },
+        special: function (v) { return /[^a-zA-Z0-9\s]/.test(v); },
+        space: function (v) { return v.length > 0 && !/\s/.test(v); },
+      };
+      suPass.addEventListener("input", function () {
+        document.querySelectorAll(".pw-check").forEach(function (c) {
+          const ok = pwRules[c.dataset.rule](suPass.value);
+          c.classList.toggle("ok", ok);
+          c.querySelector("i").className = ok ? "ri-check-line" : "ri-close-line";
+        });
+      });
+    }
+
+    /* demo forms — no backend yet */
+    document.querySelectorAll(".auth-form").forEach(function (f) {
+      f.addEventListener("submit", function (e) { e.preventDefault(); });
+    });
+  }
 })();
