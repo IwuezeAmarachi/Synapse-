@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════
    Synapse — landing page behaviour
    - generates the card-texture noise tile
-   - places the design's "+" sparkles (367:46738) on the grids
+   - places the design's "+" sparkles (420:11146) on the grids
    - mosaic cursor glow, hero tabs, brands ticker
    - testimonial carousel, banner dismiss, mobile menu
    ══════════════════════════════════════════════════════════ */
@@ -45,8 +45,8 @@
     ], 202)
   );
 
-  /* ── "+" sparkles (design 367:46738) ─────────────────────────
-     an 11×11 cross centred on the grid lines / card corners */
+  /* ── "+" sparkles (design 420:11146) ─────────────────────────
+     a thin 16×16 plus centred on the grid lines / card corners */
   function addSparkle(parent, x, y) {
     const s = document.createElement("span");
     s.className = "sparkle";
@@ -57,20 +57,19 @@
   }
 
   /* steps: 8 sparkles where the rails/column lines cross the card edges.
-     The 27×27 SVG canvas is asymmetric — the cross centre sits at
-     (10.5, 10.5), the rest is shadow room to the bottom-right — so the
-     offset is 10.5, putting the cross centre exactly on the intersection. */
+     The 16×16 SVG is symmetric — cross centre at (8, 8) — so the offset
+     is 8, putting the cross centre exactly on the intersection. */
   const stepsGrid = document.querySelector(".steps-grid");
   if (stepsGrid) {
-    const xs = ["-10.5px", "calc(33.333% - 10.5px)", "calc(66.666% - 10.5px)", "calc(100% - 10.5px)"];
-    const ys = ["-10.5px", "179.5px"];
+    const xs = ["-8px", "calc(33.333% - 8px)", "calc(66.666% - 8px)", "calc(100% - 8px)"];
+    const ys = ["-8px", "182px"];
     ys.forEach(function (y) { xs.forEach(function (x) { addSparkle(stepsGrid, x, y); }); });
   }
 
   /* features: one sparkle on every card corner (design shows all four) */
   document.querySelectorAll(".fcard").forEach(function (card) {
-    ["-10.5px", "calc(100% - 10.5px)"].forEach(function (y) {
-      ["-10.5px", "calc(100% - 10.5px)"].forEach(function (x) { addSparkle(card, x, y); });
+    ["-8px", "calc(100% - 8px)"].forEach(function (y) {
+      ["-8px", "calc(100% - 8px)"].forEach(function (x) { addSparkle(card, x, y); });
     });
   });
 
