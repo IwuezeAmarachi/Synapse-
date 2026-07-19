@@ -471,7 +471,7 @@
   /* ── auth page: tab toggle, password eyes, live password checks ── */
   const authTabs = document.querySelectorAll(".auth-tab");
   if (authTabs.length) {
-    const tabLine = document.getElementById("authTabLine");
+    const segThumb = document.getElementById("authSegThumb");
     const panes = {
       login: document.getElementById("paneLogin"),
       signup: document.getElementById("paneSignup"),
@@ -484,11 +484,18 @@
       });
       panes.login.hidden = name !== "login";
       panes.signup.hidden = name !== "signup";
-      tabLine.style.transform = name === "signup" ? "translateX(125%)" : "translateX(0)";
+      segThumb.style.transform = name === "signup" ? "translateX(100%)" : "translateX(0)";
       document.title = (name === "signup" ? "Sign up" : "Log in") + " — Synapse";
     }
     authTabs.forEach(function (t) {
       t.addEventListener("click", function () { setAuthTab(t.dataset.pane); });
+    });
+    /* in-card links like "Already have an account? Log in" */
+    document.querySelectorAll("[data-go]").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        setAuthTab(link.dataset.go);
+      });
     });
     if (location.hash === "#signup") setAuthTab("signup");
 
@@ -515,7 +522,7 @@
         document.querySelectorAll(".pw-check").forEach(function (c) {
           const ok = pwRules[c.dataset.rule](suPass.value);
           c.classList.toggle("ok", ok);
-          c.querySelector("i").className = ok ? "ri-check-line" : "ri-close-line";
+          c.querySelector("i").className = ok ? "ri-checkbox-circle-fill" : "ri-close-circle-line";
         });
       });
     }
