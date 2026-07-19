@@ -1875,7 +1875,6 @@ col.cmp-feat { background: rgba(77, 130, 255, 0.05); }
   width: min(440px, 100%);
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 16px;
   padding: 36px 32px 32px;
 }
 /* the site's "+" sparkles on every card corner, like the feature cards */
